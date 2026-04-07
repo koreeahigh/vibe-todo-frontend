@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(printf \"y\\\\n\")",
+      "Bash(cp -r \"c:/Users/korea/OneDrive/Desktop/코알누 바이브코딩 6기/todo-react-temp/.\" \"c:/Users/korea/OneDrive/Desktop/코알누 바이브코딩 6기/todo-react/\")",
+      "Bash(rm -rf \"c:/Users/korea/OneDrive/Desktop/코알누 바이브코딩 6기/todo-react-temp\")",
+      "Bash(npm install:*)"
+    ]
+  }
+}
